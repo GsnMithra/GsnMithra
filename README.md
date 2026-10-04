@@ -9,7 +9,7 @@ mithra@github:~$ whoami
 ```
 Name: Gsn Mithra
 
-Location: India
+Location: New York, NY, U.S.
 GitLab: https://gitlab.com/GsnMithra
 
 Socials:
