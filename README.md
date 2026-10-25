@@ -7,7 +7,7 @@ mithra@github:~$ whoami
 ```
 
 ```
-Name: Gsn Mithra
+Name: Mithra Gunturi
 
 Location: New York, NY, U.S.
 GitLab: https://gitlab.com/GsnMithra
