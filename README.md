@@ -9,8 +9,7 @@ mithra@github:~$ whoami
 
 ```
 Name: Mithra Gunturi
-
-GitLab: https://gitlab.com/GsnMithra
+Location: New York, NY
 
 Socials:
     Email: mithragsn1@gmail.com
