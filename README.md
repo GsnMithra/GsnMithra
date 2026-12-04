@@ -1,6 +1,7 @@
-<p align="center">
-    <img src="https://github.com/GsnMithra/GsnMithra/assets/50359897/49fdeafd-2a06-4ba0-891f-71ebb7c934a1" alt="" width="60%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
+  <img alt="Mithra. All things AI and beyond." src=".github/readme/hero-light.svg">
+</picture>
 
 ```
 mithra@github:~$ whoami
@@ -9,7 +10,6 @@ mithra@github:~$ whoami
 ```
 Name: Mithra Gunturi
 
-Location: New York, NY, U.S.
 GitLab: https://gitlab.com/GsnMithra
 
 Socials:
