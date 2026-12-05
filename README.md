@@ -1,7 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
-  <img alt="Mithra. All things AI and beyond." src=".github/readme/hero-light.svg">
-</picture>
+<img alt="Mithra. New York, NY." src=".github/readme/hero.svg">
+
+<br>
 
 ```
 mithra@github:~$ whoami
